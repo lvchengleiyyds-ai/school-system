@@ -1,0 +1,370 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: linear-gradient(rgba(230, 235, 240, 0.88), rgba(230, 235, 240, 0.88)), url("../images/school_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #222222;
+}
+
+/* login page */
+.school-login-page {
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 60, 110, 0.35), rgba(0, 60, 110, 0.35)), url("../images/school_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.top-title {
+    position: absolute;
+    top: 45px;
+    left: 70px;
+    color: white;
+}
+
+.top-title h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.top-title p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.login-panel {
+    width: 360px;
+    background-color: rgba(10, 25, 40, 0.82);
+    color: white;
+    padding: 35px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.login-panel h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 15px;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+}
+
+.login-panel label {
+    display: block;
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.login-panel input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.login-panel button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 11px;
+    background-color: #00527a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.login-panel button:hover {
+    background-color: #003f5f;
+}
+
+.login-bottom {
+    margin-top: 18px;
+    text-align: center;
+}
+
+.login-bottom a {
+    color: white;
+    font-size: 13px;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+.login-bottom a:hover {
+    text-decoration: underline;
+}
+
+.footer-text {
+    position: absolute;
+    bottom: 18px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 13px;
+}
+
+/* dashboard page */
+.dashboard-page {
+    min-height: 100vh;
+    padding-top: 45px;
+    background-image: linear-gradient(rgba(230, 235, 240, 0.82), rgba(230, 235, 240, 0.82)), url("../images/school_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.dashboard-box {
+    width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 30px;
+}
+
+.dashboard-box h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 30px;
+}
+
+.dashboard-box h2 {
+    text-align: center;
+    margin-top: 8px;
+    font-size: 20px;
+    color: #444444;
+}
+
+.login-user {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.dashboard-card {
+    border: 1px solid #cccccc;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.dashboard-card h3 {
+    margin-top: 0;
+    color: #00527a;
+}
+
+.dashboard-card p {
+    font-size: 14px;
+    color: #555555;
+    min-height: 35px;
+}
+
+.dashboard-card a {
+    display: inline-block;
+    background-color: #00527a;
+    color: white;
+    padding: 9px 12px;
+    margin-right: 8px;
+    margin-top: 8px;
+    text-decoration: none;
+}
+
+.dashboard-card a:hover {
+    background-color: #003f5f;
+}
+
+/* logout button */
+.logout-area {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.logout-area a {
+    display: inline-block;
+    background-color: #555555;
+    color: white;
+    padding: 9px 18px;
+    text-decoration: none;
+}
+
+.logout-area a:hover {
+    background-color: #333333;
+}
+
+/* normal page layout */
+.page-container {
+    width: 90%;
+    margin: 35px auto;
+    padding: 22px;
+    background-color: white;
+    border: 1px solid #cfcfcf;
+}
+
+.page-container h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.page-container p {
+    text-align: center;
+}
+
+.page-container a {
+    color: #00527a;
+    text-decoration: none;
+}
+
+.page-container a:hover {
+    text-decoration: underline;
+}
+
+/* table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th {
+    background-color: #00527a;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+td {
+    border: 1px solid #cfcfcf;
+    padding: 8px;
+    text-align: center;
+}
+
+/* form pages */
+.form-container {
+    width: 520px;
+    margin: 40px auto;
+    padding: 22px;
+    background-color: white;
+    border: 1px solid #cfcfcf;
+}
+
+.form-container h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.form-container p {
+    text-align: center;
+}
+
+.form-container a {
+    color: #00527a;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 12px;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #999999;
+    box-sizing: border-box;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 18px;
+    background-color: #00527a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.form-container button:hover {
+    background-color: #003f5f;
+}
+
+/* message text */
+.error {
+    color: red;
+    text-align: center;
+    font-size: 13px;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* action button */
+.btn,
+.page-container a.btn {
+    display: inline-block;
+    background-color: #00527a;
+    color: white;
+    padding: 6px 12px;
+    text-decoration: none;
+    margin: 3px;
+}
+
+.btn:hover,
+.page-container a.btn:hover {
+    background-color: #003f5f;
+    color: white;
+    text-decoration: none;
+}
+
+/* old dashboard support */
+.dashboard {
+    width: 750px;
+    margin: 60px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #cfcfcf;
+    text-align: center;
+}
+
+.menu {
+    margin-top: 25px;
+}
+
+.menu a {
+    display: inline-block;
+    background-color: #00527a;
+    color: white;
+    padding: 10px 14px;
+    margin: 6px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #003f5f;
+}
